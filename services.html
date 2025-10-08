@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Services – GBS</title><link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><link rel="icon" href="conor.jpg"></head>
+<body>
+<header class="header">
+  <div class="bar">
+    <div class="nav">
+      <a href="#" onclick="openModal('memberModal');return false;">🔒 Tonight's Event</a>
+    </div>
+    <img class="logo-small" src="conor.jpg" alt="GBS logo">
+    <div class="nav">
+      <a href="menus.html">Menus</a>
+      <a href="recipes.html">Recipes</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="#" onclick="openModal('adminModal');return false;">⚙️ Admin</a>
+    </div>
+  </div>
+</header>
+<main class="container"><div class="banner"><h1>Services</h1></div><section class="box side-title" data-title="SERVICES"><div class="accordion" id="acc"><details><summary>Bar Setup</summary><div class='content' data-edit id='Services_Bar_Setup'><p>Compact footprint, fully plumbed water tanks, fast to deploy in most venues.</p></div></details><details><summary>Staffing</summary><div class='content' data-edit id='Services_Staffing'><p>Professional, friendly bartenders with decades of combined experience.</p></div></details><details><summary>Stock Planning</summary><div class='content' data-edit id='Services_Stock_Planning'><p>From glassware to garnishes — we help you plan the perfect service.</p></div></details></div></section></main>
+<div id="adminBar" class="adminbar"><a class="button" href="#" onclick="adminSave()">💾 Save</a><a class="button" href="#" style="background:#444" onclick="adminLogout()">Logout</a><a class="button" href="admin.html">📊 Petty Cash</a></div>
+<div id="toast" class="toast">✅ Changes saved</div><script src="app.js"></script><script>onlyOne("#acc details");adminInit();</script></body></html>

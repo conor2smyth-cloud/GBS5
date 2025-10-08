@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact – GBS</title><link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><link rel="icon" href="conor.jpg"></head>
+<body>
+<header class="header">
+  <div class="bar">
+    <div class="nav">
+      <a href="#" onclick="openModal('memberModal');return false;">🔒 Tonight's Event</a>
+    </div>
+    <img class="logo-small" src="conor.jpg" alt="GBS logo">
+    <div class="nav">
+      <a href="menus.html">Menus</a>
+      <a href="recipes.html">Recipes</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="#" onclick="openModal('adminModal');return false;">⚙️ Admin</a>
+    </div>
+  </div>
+</header>
+<main class="container"><div class="banner"><h1>Contact</h1></div>
+<section class="box side-title" data-title="CONTACT">
+  <div class="content" data-edit id="contactInfo">
+    <p>Email: info@gbsbartending.com</p><p>Phone: +353 86 123 4567</p><p>Instagram: @gbsbartending</p>
+  </div>
+  <div class="box" style="margin-top:12px">
+    <form>
+      <p><input type="text" placeholder="Your Name" style="width:100%;padding:12px;border-radius:10px;border:1px solid #2b2b2b;background:#111;color:#fff"></p>
+      <p><input type="email" placeholder="Email" style="width:100%;padding:12px;border-radius:10px;border:1px solid #2b2b2b;background:#111;color:#fff"></p>
+      <p><textarea placeholder="Tell us about your event" style="width:100%;height:120px;padding:12px;border-radius:10px;border:1px solid #2b2b2b;background:#111;color:#fff"></textarea></p>
+      <a class="button" href="#">Send</a>
+    </form>
+  </div>
+</section></main>
+<div id="adminBar" class="adminbar"><a class="button" href="#" onclick="adminSave()">💾 Save</a><a class="button" href="#" style="background:#444" onclick="adminLogout()">Logout</a><a class="button" href="admin.html">📊 Petty Cash</a></div>
+<div id="toast" class="toast">✅ Changes saved</div><script src="app.js"></script><script>adminInit();</script></body></html>

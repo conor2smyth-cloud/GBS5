@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin – Petty Cash</title><link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><link rel="icon" href="conor.jpg"></head>
+<body>
+<header class="header">
+  <div class="bar">
+    <div class="nav">
+      <a href="#" onclick="openModal('memberModal');return false;">🔒 Tonight's Event</a>
+    </div>
+    <img class="logo-small" src="conor.jpg" alt="GBS logo">
+    <div class="nav">
+      <a href="menus.html">Menus</a>
+      <a href="recipes.html">Recipes</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="#" onclick="openModal('adminModal');return false;">⚙️ Admin</a>
+    </div>
+  </div>
+</header>
+<main class="container"><div class="banner"><h1>Petty Cash</h1></div>
+<section class="box">
+  <p>Track small purchases on the go. Data saves to this device.</p>
+  <table class="petty">
+    <thead><tr><th>Date</th><th>Item / Description</th><th>Amount (€)</th><th>Category</th></tr></thead>
+    <tbody id="pettyBody">
+      <tr><td><input value="05/10/2025"></td><td><input value="Limes"></td><td><input type="number" value="6.50"></td><td><input value="Stock"></td></tr>
+      <tr><td><input value="05/10/2025"></td><td><input value="Glassware"></td><td><input type="number" value="24.00"></td><td><input value="Equipment"></td></tr>
+      <tr><td><input value="05/10/2025"></td><td><input value="Tips Payout"></td><td><input type="number" value="120.00"></td><td><input value="Staff"></td></tr>
+      <tr><td><input value="06/10/2025"></td><td><input value="Ice"></td><td><input type="number" value="8.00"></td><td><input value="Consumable"></td></tr>
+    </tbody>
+  </table>
+  <div style="display:flex;gap:8px;align-items:center;justify-content:flex-end;margin-top:10px">
+    <a class="button" href="#" onclick="addPettyRow()">+ Add Row</a>
+    <a class="button" href="#" style="background:#444" onclick="pettySave()">Save</a>
+    <div class="box" style="padding:8px 12px">Total: € <span id="pettyTotal">0.00</span></div>
+  </div>
+</section></main>
+<div id="toast" class="toast">✅ Saved</div>
+<script src="app.js"></script><script>pettyInit();</script></body></html>

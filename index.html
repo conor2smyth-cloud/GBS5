@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GBS Bartending</title>
+<meta name="description" content="Dundalk bartenders serving Louth and surrounds. Portable fully plumbed bar.">
+<link rel="icon" href="conor.jpg"><link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head>
+<body>
+
+<header class="header">
+  <div class="bar">
+    <div class="nav">
+      <a href="#" onclick="openModal('memberModal');return false;">🔒 Tonight's Event</a>
+    </div>
+    <img class="logo-small" src="conor.jpg" alt="GBS logo">
+    <div class="nav">
+      <a href="menus.html">Menus</a>
+      <a href="recipes.html">Recipes</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="#" onclick="openModal('adminModal');return false;">⚙️ Admin</a>
+    </div>
+  </div>
+</header>
+
+<main class="container center">
+  <div class="box" style="max-width:760px">
+    <img class="logo" src="conor.jpg" alt="GBS logo">
+    <h1 data-edit id="welcomeTitle">Welcome to GBS Bartending</h1>
+    <div class="divider"></div>
+    <div class="about">
+      <details id="about">
+        <summary><strong>About GBS Bartending</strong></summary>
+        <div class="content" data-edit id="aboutText">
+          <p>Based in <strong>Dundalk</strong>, we proudly serve <strong>Louth and the surrounding areas</strong> with a commitment to quality, professionalism, and personality.</p>
+          <p>With <strong>decades of combined experience</strong>, our team delivers a seamless bar experience for weddings, private parties, and corporate events — all from a <strong>portable, fully plumbed bar system</strong> that requires only a small footprint and comes equipped with its own water tanks.</p>
+          <p>We believe in <strong>craftsmanship over convenience</strong>, and in delivering <strong>high-quality drinks and genuine service</strong> that leave a lasting impression on your guests.</p>
+        </div>
+      </details>
+    </div>
+    <a class="button" href="menus.html">Welcome to the Bar</a>
+  </div>
+</main>
+
+<!-- Member modal -->
+<div id="memberModal" class="modal">
+  <div class="box" style="width:min(420px,92vw)">
+    <h2>Tonight's Event</h2>
+    <p>Enter the 4‑digit code to continue.</p>
+    <input class="pin" id="memberPin" maxlength="4" inputmode="numeric" placeholder="0000">
+    <div style="margin-top:12px;display:flex;gap:8px;justify-content:center">
+      <a class="button" href="#" onclick="checkMember(document.getElementById('memberPin').value)">Enter</a>
+      <a class="button" href="#" style="background:#444" onclick="closeModal('memberModal')">Cancel</a>
+    </div>
+  </div>
+</div>
+
+<!-- Admin modal -->
+<div id="adminModal" class="modal">
+  <div class="box" style="width:min(420px,92vw)">
+    <h2>Admin Login</h2>
+    <p>Enter the 4‑digit admin code.</p>
+    <input class="pin" id="adminPin" maxlength="4" inputmode="numeric" placeholder="0000">
+    <div style="margin-top:12px;display:flex;gap:8px;justify-content:center">
+      <a class="button" href="#" onclick="adminLogin(document.getElementById('adminPin').value)">Enter</a>
+      <a class="button" href="#" style="background:#444" onclick="closeModal('adminModal')">Cancel</a>
+      <a class="button" href="admin.html" style="background:#333;border:1px solid #444">Open Petty Cash</a>
+    </div>
+  </div>
+</div>
+
+<div id="adminBar" class="adminbar">
+  <a class="button" href="#" onclick="adminSave()">💾 Save</a>
+  <a class="button" href="#" style="background:#444" onclick="adminLogout()">Logout</a>
+  <a class="button" href="admin.html">📊 Petty Cash</a>
+</div>
+<div id="toast" class="toast">✅ Changes saved</div>
+
+<script src="app.js"></script>
+<script>adminInit();</script>
+</body></html>

@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Menus – GBS</title><link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><link rel="icon" href="conor.jpg"></head>
+<body>
+<header class="header">
+  <div class="bar">
+    <div class="nav">
+      <a href="#" onclick="openModal('memberModal');return false;">🔒 Tonight's Event</a>
+    </div>
+    <img class="logo-small" src="conor.jpg" alt="GBS logo">
+    <div class="nav">
+      <a href="menus.html">Menus</a>
+      <a href="recipes.html">Recipes</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="#" onclick="openModal('adminModal');return false;">⚙️ Admin</a>
+    </div>
+  </div>
+</header>
+<main class="container"><div class="banner"><h1>Menus</h1></div><section class="box side-title" data-title="MENUS"><div class="accordion" id="acc"><details><summary>Weddings</summary><div class='content' data-edit id='Menus_Weddings'><p>Champagne reception, signature cocktails, late-night coffees. Tailored to the couple’s tastes and schedule.</p></div></details><details><summary>Corporate</summary><div class='content' data-edit id='Menus_Corporate'><p>Fast service packages, mocktail bars, branded garnishes, efficient logistics.</p></div></details><details><summary>Private Parties</summary><div class='content' data-edit id='Menus_Private_Parties'><p>Seasonal spritzes, classics, and zero-proof options for every guest.</p></div></details><details><summary>Why GBS</summary><div class='content' data-edit id='Menus_Why_GBS'><p>Decades of combined experience, fully plumbed portable bar, and a focus on quality and service.</p></div></details></div></section></main>
+<div id="adminBar" class="adminbar"><a class="button" href="#" onclick="adminSave()">💾 Save</a><a class="button" href="#" style="background:#444" onclick="adminLogout()">Logout</a><a class="button" href="admin.html">📊 Petty Cash</a></div>
+<div id="toast" class="toast">✅ Changes saved</div><script src="app.js"></script><script>onlyOne("#acc details");adminInit();</script></body></html>

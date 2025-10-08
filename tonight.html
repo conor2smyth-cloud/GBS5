@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tonight's Event – GBS</title><link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><link rel="icon" href="conor.jpg"></head>
+<body onload="ensureMember()">
+<header class="header">
+  <div class="bar">
+    <div></div>
+    <img class="logo-small" src="conor.jpg" alt="GBS logo">
+    <div class="nav">
+      <a href="menus.html">Menus</a><a href="recipes.html">Recipes</a><a href="services.html">Services</a><a href="contact.html">Contact</a><a href="gallery.html">Gallery</a>
+      <a href="#" onclick="openModal('adminModal');return false;">⚙️ Admin</a>
+    </div>
+  </div>
+  <div class="container" style="text-align:center;color:#ff1a1a;margin-top:4px">Now Playing: [Song] • Up Next: [Next]</div>
+</header>
+
+<main class="container">
+  <div class="banner"><h1 data-edit id="bn1">Sip</h1></div>
+  <section class="box side-title" data-title="SIP">
+    <p data-edit id="sipIntro">Our menu for tonight — crafted for balance, flavour, and fun.</p>
+    <div class="box" data-edit id="cocktails"><h2>Cocktails</h2><p>Old Fashioned – Bourbon, bitters, sugar, orange peel.</p><p>Margarita – Tequila, triple sec, fresh lime.</p><p>Espresso Martini – Vodka, espresso, coffee liqueur.</p></div>
+    <div class="box" data-edit id="draft"><h2>Draft</h2><p>Guinness • Heineken • IPA</p></div>
+    <div class="box" data-edit id="spirits"><h2>Spirits</h2><p>Jameson • Grey Goose • Hendrick’s • Havana Club</p></div>
+    <div class="box" data-edit id="mixers"><h2>Mixers</h2><p>Tonic • Soda • Cola • Lemonade • Ginger Ale</p></div>
+    <div class="box" data-edit id="bottles"><h2>Bottles</h2><p>Lager • Cider • Zero‑Alcohol choices</p></div>
+    <div class="box" data-edit id="wine"><h2>Wine</h2><p>House Red • House White • Prosecco</p></div>
+  </section>
+
+  <div class="banner"><h1 data-edit id="bn2">Tip</h1></div>
+  <section class="box side-title" data-title="TIP">
+    <p>All tips are appreciated and shared equally amongst serving staff.</p>
+    <div class="box" style="text-align:center">
+      <img src="qr.svg" width="240" height="240" alt="QR">
+      <div style="display:flex;gap:14px;justify-content:center;margin-top:10px">
+        <img src="revolut.svg" alt="Revolut">
+        <img src="applepay.svg" alt="Apple Pay">
+      </div>
+      <div style="margin-top:14px;display:flex;gap:10px;justify-content:center">
+        <a class="button" href="#">Tip via Revolut</a>
+        <a class="button" href="#">Tip via Apple Pay</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="banner"><h1 data-edit id="bn3">Celebrate</h1></div>
+  <section class="box side-title" data-title="CELEBRATE">
+    <p data-edit id="celeIntro">Tonight's Event — request a tune and share your best photos live.</p>
+    <p><a class="button" href="#">Request a tune (Spotify Jam)</a></p>
+    <div style="display:grid;grid-template-columns:260px 1fr;gap:16px">
+      <div class="rail" id="rail"></div>
+      <div>
+        <div class="upload" id="dropzone">Click or drop photos here to upload</div>
+        <div class="box" style="margin-top:14px">
+          <h3>Gallery (Approved)</h3>
+          <div id="thumbs" style="display:flex;gap:10px;flex-wrap:wrap"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Admin modal -->
+<div id="adminModal" class="modal">
+  <div class="box" style="width:min(420px,92vw)">
+    <h2>Admin Login</h2>
+    <p>Enter the 4‑digit admin code.</p>
+    <input class="pin" id="adminPin" maxlength="4" inputmode="numeric" placeholder="0000">
+    <div style="margin-top:12px;display:flex;gap:8px;justify-content:center">
+      <a class="button" href="#" onclick="adminLogin(document.getElementById('adminPin').value)">Enter</a>
+      <a class="button" href="#" style="background:#444" onclick="closeModal('adminModal')">Cancel</a>
+      <a class="button" href="admin.html" style="background:#333;border:1px solid #444">Open Petty Cash</a>
+    </div>
+  </div>
+</div>
+
+<div id="adminBar" class="adminbar">
+  <a class="button" href="#" onclick="adminSave()">💾 Save</a>
+  <a class="button" href="#" style="background:#444" onclick="adminLogout()">Logout</a>
+  <a class="button" href="admin.html">📊 Petty Cash</a>
+</div>
+<div id="toast" class="toast">✅ Changes saved</div>
+
+<script src="app.js"></script>
+<script>adminInit();initUpload();initRail();</script>
+</body></html>

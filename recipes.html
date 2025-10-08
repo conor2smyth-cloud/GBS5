@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recipes – GBS</title><link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><link rel="icon" href="conor.jpg"></head>
+<body>
+<header class="header">
+  <div class="bar">
+    <div class="nav">
+      <a href="#" onclick="openModal('memberModal');return false;">🔒 Tonight's Event</a>
+    </div>
+    <img class="logo-small" src="conor.jpg" alt="GBS logo">
+    <div class="nav">
+      <a href="menus.html">Menus</a>
+      <a href="recipes.html">Recipes</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="#" onclick="openModal('adminModal');return false;">⚙️ Admin</a>
+    </div>
+  </div>
+</header>
+<main class="container"><div class="banner"><h1>Recipes</h1></div><section class="box side-title" data-title="RECIPES"><div class="accordion" id="acc"><details><summary>Gerry's No‑Nonsense Old Fashioned</summary><div class='content' data-edit id='Recipes_Gerry's_No‑Nonsense_Old_Fashioned'><p>Bourbon, bitters, sugar, orange peel — stirred, never shaken.</p></div></details><details><summary>Aaron’s Glam Espresso Martini</summary><div class='content' data-edit id='Recipes_Aaron’s_Glam_Espresso_Martini'><p>Vodka, coffee liqueur, fresh espresso — hard shake for silky foam.</p></div></details><details><summary>House Sour</summary><div class='content' data-edit id='Recipes_House_Sour'><p>Irish whiskey, lemon, simple syrup, optional egg white, dash of bitters.</p></div></details></div></section></main>
+<div id="adminBar" class="adminbar"><a class="button" href="#" onclick="adminSave()">💾 Save</a><a class="button" href="#" style="background:#444" onclick="adminLogout()">Logout</a><a class="button" href="admin.html">📊 Petty Cash</a></div>
+<div id="toast" class="toast">✅ Changes saved</div><script src="app.js"></script><script>onlyOne("#acc details");adminInit();</script></body></html>
